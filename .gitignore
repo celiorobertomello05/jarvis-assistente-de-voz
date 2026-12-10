@@ -1,0 +1,16 @@
+# Esta pasta tem outros arquivos pessoais: só entra no Git o que está liberado abaixo.
+*
+!.gitignore
+!README.md
+!LICENSE
+!requirements.txt
+!iniciar_jarvis.bat
+!jarvis_config.exemplo.json
+!jarvis_fundo.py
+!apps.py
+!comandos.py
+!falas.py
+!palmas.py
+!ouvido_nuvem.py
+!icones/
+!icones/*.ico
